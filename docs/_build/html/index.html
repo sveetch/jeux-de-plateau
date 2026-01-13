@@ -1,0 +1,482 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="./">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html">
+        <link rel="prefetch" href="_static/logo.png" as="image">
+
+    <link rel="shortcut icon" href="_static/favicon.ico"><!-- Generated with Sphinx 8.1.3 and Furo 2025.12.19 -->
+        <title>Jeux de plateauv0.1.0</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="_static/css/furo-adjustments.css?v=fab89bef" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #eeffcc;
+  --color-code-foreground: black;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="#"><div class="brand">Jeux de plateau<br><small>v0.1.0</small></div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="#">
+  <div class="sidebar-logo-container">
+    <img class="sidebar-logo" src="_static/logo.png" alt="Logo"/>
+  </div>
+  
+  <span class="sidebar-brand-text">Jeux de plateau<br><small>v0.1.0</small></span>
+  
+</a><form class="sidebar-search-container" method="get" action="search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="_sources/index.rst.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="jeux-de-plateau">
+<h1>Jeux de plateau<a class="headerlink" href="#jeux-de-plateau" title="Link to this heading">¶</a></h1>
+<dl class="field-list simple">
+<dt class="field-odd">Date<span class="colon">:</span></dt>
+<dd class="field-odd"><p>2026-01-13</p>
+</dd>
+</dl>
+<p>Il y a beaucoup de catégories différentes de jeux de plateau, qui lui même est une
+catégorie de jeux de société qui s’articule autour d’un plateau et de figurines, mais
+ce document se centre autour de celles qui nous intéressent particulièrement.</p>
+<dl>
+<dt>Le Dungeon crawler</dt><dd><p>Tel que “Heroes Quests” où les joueurs incarnent des personnages qui explorent un
+endroit clôt pour y trouver des objectifs ou trésôrs en traversant des obstacles et
+en combattant des ennemis.</p>
+</dd>
+<dt>Escarmouche</dt><dd><p>Les joueurs incarnent des personnages qui affrontent d’autres personnages, parfois
+d’autres joueurs, parfois des “mobs”. Éventuellement parfois des objectifs sont à
+réaliser.</p>
+<p>Heroclix et Zombicide sont deux sortes de jeu d’escarmouche.</p>
+</dd>
+</dl>
+<section id="alien-de-gal-force">
+<h2>Alien de Gal Force<a class="headerlink" href="#alien-de-gal-force" title="Link to this heading">¶</a></h2>
+<dl class="simple">
+<dt>Type</dt><dd><p>Escarmouche</p>
+</dd>
+<dt>Lien(s)</dt><dd><p><a class="reference external" href="https://paradoxetemporel.fr/30490-test-daliens-another-glorious-day-in-the-corps.html">https://paradoxetemporel.fr/30490-test-daliens-another-glorious-day-in-the-corps.html</a></p>
+</dd>
+</dl>
+<p>Un Dungeon crawler dans le monde d’Alien. Visuellement ça semble proche du jeu de jadis
+“Space Crusader” (sorti quelques années après Heroes Quests par MB en France) mais avec
+quelques divergences de modernisation.</p>
+<p>En résumé il y a des objectifs à réaliser, il y a des blips sur la carte et certains
+sont des aliens, il doit y avoir des phénomènes de hordes d’assaut parfois. Certains
+le compare dèsfois à Zombicide pour certains mécaniques.</p>
+<p>Le jeu de base et deux extensions existent en français (bien qu’une seule extension
+semble encore trouvable en vente).</p>
+<p>Le contenu du jeu est de bonne facture mais un défaut constamment remonté et qu’il faut
+monter toute les figurines soi-même (découpages, barbotages et collage).</p>
+</section>
+<section id="core-space">
+<h2>Core space<a class="headerlink" href="#core-space" title="Link to this heading">¶</a></h2>
+<dl class="simple">
+<dt>Type</dt><dd><p>Dungeon crawler</p>
+</dd>
+<dt>Lien(s)</dt><dd><ul class="simple">
+<li><p><a class="reference external" href="https://www.conso-mag.com/core-space-survie-marchandage-et-trahison-aux-confins-de-la-galaxie/">https://www.conso-mag.com/core-space-survie-marchandage-et-trahison-aux-confins-de-la-galaxie/</a></p></li>
+<li><p><a class="reference external" href="https://www.unificationfrance.com/article64806.html">https://www.unificationfrance.com/article64806.html</a></p></li>
+</ul>
+</dd>
+</dl>
+<p>Un Dungeon crawler qui offrirait une expérience proche de certains aspects des RPG.</p>
+<p>Le jeu de base ne contient que deux équipes de joueurs, pour jouer avec plus de joueurs
+il faut acquérir une extension supplémentaire. Quoiqu’il en soit le plateau est très
+fourni en décors et en figurines.</p>
+</section>
+<section id="gloomhaven">
+<h2>Gloomhaven<a class="headerlink" href="#gloomhaven" title="Link to this heading">¶</a></h2>
+<dl class="simple">
+<dt>Type</dt><dd><p>Dungeon crawler</p>
+</dd>
+<dt>Lien(s)</dt><dd><ul class="simple">
+<li><p><a class="reference external" href="https://www.vindjeu.eu/prd/2018/05/20/gloomhaven/">https://www.vindjeu.eu/prd/2018/05/20/gloomhaven/</a></p></li>
+<li><p><a class="reference external" href="https://ludovox.fr/test/test-de-gloomhaven/">https://ludovox.fr/test/test-de-gloomhaven/</a></p></li>
+</ul>
+</dd>
+</dl>
+<p>Un jeu des années 2010 qui semble avoir connu un certain succès et qui est encore
+énoncé par les spécialistes. C’est très riche mais du coup assez long (il faut compter
+1h30 de jeu par joueur) et un peu complexe.</p>
+<p>Le jeu a aussi eu une suite nommée Frosthaven, à priori avec une compatibilité
+partielle.</p>
+</section>
+<section id="heroclix">
+<h2>Heroclix<a class="headerlink" href="#heroclix" title="Link to this heading">¶</a></h2>
+<dl class="simple">
+<dt>Type</dt><dd><p>Escarmouche</p>
+</dd>
+<dt>Lien(s)</dt><dd><ul class="simple">
+<li><p><a class="reference external" href="https://fr.wikipedia.org/wiki/HeroClix">https://fr.wikipedia.org/wiki/HeroClix</a></p></li>
+<li><p><a class="reference external" href="https://www.scifi-universe.com/critiques/2612/marvel-heroclix">https://www.scifi-universe.com/critiques/2612/marvel-heroclix</a></p></li>
+</ul>
+</dd>
+</dl>
+<p>Un jeu d’escarmouche de personnages sur un plateaux à plusieurs niveaux
+(éventuellement) dont tout les personnages sont tirés de licences de comics.</p>
+<p>Il y a eu plusieurs évolutions des règles depuis sa création (dans les années 2000) et
+de très très nombreuses figurines éditées (probablement un millier) chacune ayant ses
+propres caractéristiques, il y a même des grosses figurines spéciales tel un Boss de
+fin de jeu.</p>
+<p>Les principes sont assez simples mais il faut maîtriser les compétences des personnages
+qui peuvent varier sur certaines éditions, ça demande un petit investissement des
+joueurs dans les figurines qu’ils sélectionnent. En général les parties durent de 1h à
+1h30 lorsqu’on connaît un peu les compétences et les phases de jeu.</p>
+<p>Une des particularité du jeu est que toute les figurines ont un disque dans leur socle
+que l’ont fait tourner et qui fait varier ses capacités.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Après mon époque Magic the Gathering, j’ai cherché un jeu de plateau et je me suis
+lancé dans celui-ci. J’ai été pris de collectionnite aigue et j’ai amassé deux
+jeux de base, deux ou trois extensions et une centaine de figurines. Tout ça est
+encore entreposé chez moi.</p>
+</div>
+</section>
+<section id="heroscape">
+<h2>Heroscape<a class="headerlink" href="#heroscape" title="Link to this heading">¶</a></h2>
+<dl class="simple">
+<dt>Type</dt><dd><p>Escarmouche</p>
+</dd>
+<dt>Lien(s)</dt><dd><ul class="simple">
+<li><p><a class="reference external" href="https://fr.wikipedia.org/wiki/Heroscape">https://fr.wikipedia.org/wiki/Heroscape</a></p></li>
+<li><p><a class="reference external" href="http://www.cyberfab.fr/heroscape_040306.php">http://www.cyberfab.fr/heroscape_040306.php</a></p></li>
+</ul>
+</dd>
+</dl>
+<p>Comparativement à Heroclix, les combats reposent plus sur les phases de combats que
+sur les caractéristiques des personnages.</p>
+<p>L’univers du jeu mêle Heroic fantasy et Science fiction.</p>
+<p>Sorti initialement en 2004 par MB avec des extensions qui ont suivi, il a été abandonné
+vers 2010. Mais son succès populaire et sa communauté ont fait qu’il a depuis été
+réédité vers 2024 par une autre société (Renegade). À priori les deux éditions sont
+globalement compatibles.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Un jeu que j’ai acheté après Heroclix dans son édition originale. Le jeu de base
+est stocké dans une boîte dans mon garage mais je n’y jamais vraiment joué.</p>
+</div>
+</section>
+<section id="maladum">
+<h2>Maladum<a class="headerlink" href="#maladum" title="Link to this heading">¶</a></h2>
+<dl class="simple">
+<dt>Type</dt><dd><p>Dungeon crawler</p>
+</dd>
+<dt>Lien(s)</dt><dd><ul class="simple">
+<li><p><a class="reference external" href="https://123universjeux.fr/test-du-jeu-battle-systems-maladum-donjons-denveron-pour-1-joueur-des-14-ans">https://123universjeux.fr/test-du-jeu-battle-systems-maladum-donjons-denveron-pour-1-joueur-des-14-ans</a></p></li>
+<li><p><a class="reference external" href="https://onemoremini.fr/topic/415/maladum-maladum-dungeons-of-enveron-rule-preview">https://onemoremini.fr/topic/415/maladum-maladum-dungeons-of-enveron-rule-preview</a></p></li>
+</ul>
+</dd>
+</dl>
+<p>Créé par les fondateurs de <strong>Core Space</strong> quelques années après son succès, Maladum en
+est l’héritage mais s’oriente plus vers un mélange de Dungeon crawler avec un Role
+playing game.</p>
+<p>L’aspect RPG du jeu est promu par le fait qu’on semble devoir créer ou assembler les
+scénarios (passé les deux premiers tutoriels) ainsi que le plateau de jeu. Certains
+joueurs critiquent un peu ce système car il semble allonger la durée de mise en place
+avant de pouvoir jouer.</p>
+<p>Le contenu de la boîte semble bien fourni et il existe déjà au moins deux extensions.</p>
+</section>
+<section id="memoire-44">
+<h2>Mémoire 44<a class="headerlink" href="#memoire-44" title="Link to this heading">¶</a></h2>
+<dl class="simple">
+<dt>Type</dt><dd><p>Escarmouche</p>
+</dd>
+<dt>Lien(s)</dt><dd><ul class="simple">
+<li><p><a class="reference external" href="https://paradoxetemporel.fr/67427-test-et-avis-de-memoire-44-2025-chez-days-of-wonder.html">https://paradoxetemporel.fr/67427-test-et-avis-de-memoire-44-2025-chez-days-of-wonder.html</a></p></li>
+<li><p><a class="reference external" href="https://www.wargamer.fr/memoire-44-etat-des-lieux-et-analyse-dun-jeu-a-part/">https://www.wargamer.fr/memoire-44-etat-des-lieux-et-analyse-dun-jeu-a-part/</a></p></li>
+</ul>
+</dd>
+</dl>
+<p>Un jeu populaire d’escarmouche basé sur des batailles historiques, originellement
+autour de la seconde guerre mondiale. Il existe de nombreuses éditions différentes
+(mais toutes autonomes) selon des époques ou régions d’affrontements.</p>
+<p>Le jeu est assez simple et laisse un peu de part au hasard des dés. Une fois les règles
+un peu maîtrisés les parties durent entre 30 à 45min respectivement pour trois à deux
+joueurs.</p>
+<p>Il existe beaucoup d’éditions sur des thèmes ou univers différents comme
+<a class="reference external" href="https://www.daysofwonder.com/fr/game/star-wars-la-bataille-de-hoth-le-jeu-de-societe/">Star Wars : La Bataille de Hoth</a></p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Il faut savoir qu’un des buts du jeu est la véracité historique, du coup chaque
+édition a une orientation.</p>
+<p>Par exemple pour l’édition sur le débarquement en Normandie, le challenge se situe
+du côté des alliés (qui débarquent) et les allemands sont alors en supériorités. De
+fait donc les alliés et les allemands doivent profiter de mécaniques et atouts
+différents pour arriver à la victoire.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Je possède un des jeux de base, celui sur le débarquement je pense.</p>
+</div>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          
+          
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026, David Thenon
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Jeux de plateau</a><ul>
+<li><a class="reference internal" href="#alien-de-gal-force">Alien de Gal Force</a></li>
+<li><a class="reference internal" href="#core-space">Core space</a></li>
+<li><a class="reference internal" href="#gloomhaven">Gloomhaven</a></li>
+<li><a class="reference internal" href="#heroclix">Heroclix</a></li>
+<li><a class="reference internal" href="#heroscape">Heroscape</a></li>
+<li><a class="reference internal" href="#maladum">Maladum</a></li>
+<li><a class="reference internal" href="#memoire-44">Mémoire 44</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="_static/documentation_options.js?v=01f34227"></script>
+    <script src="_static/doctools.js?v=9bcbadda"></script>
+    <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="_static/copybutton.js?v=f281be69"></script>
+    </body>
+</html>

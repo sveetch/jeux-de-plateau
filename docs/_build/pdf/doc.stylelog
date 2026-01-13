@@ -1,0 +1,1709 @@
+---------------------------------- page 1 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### DownExpandingContainer('title')
+  StaticGroupedFlowables()
+    Paragraph('Jeux de plateau documentation', style='title page title')
+         > (0,0,1,0,2) title page title [Sphinx] > DEFAULT
+           (0,0,0,0,2) body [Sphinx] > default
+        SingleStyledText('Jeux de plateau documentation')
+    Paragraph('Release 0.1.0', style='title page subtitle')
+         > (0,0,1,0,2) title page subtitle [Sphinx] > title page title
+           (0,0,0,0,2) body [Sphinx] > default
+        SingleStyledText('Release 0.1.0')
+    Paragraph('David Thenon', style='title page author')
+         > (0,0,1,0,2) title page author [Sphinx] > DEFAULT
+           (0,0,0,0,2) body [Sphinx] > default
+        SingleStyledText('David Thenon')
+    Paragraph('Jan 13, 2026', style='title page date')
+         > (0,0,1,0,2) title page date [Sphinx] > DEFAULT
+           (0,0,0,0,2) body [Sphinx] > default
+        SingleStyledText('Jan 13, 2026')
+---------------------------------- page i ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### FlowablesContainer('chapter title')
+  Paragraph('Table of Contents', style='front matter section title')
+       > (0,0,1,0,2) front matter section title [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      Field('Table of Contents')
+        StringField('Table of Contents')
+          SingleStyledText('Table of Contents')
+#### ChainedContainer('column1')
+  StaticGroupedFlowables()
+    TableOfContentsSection(style='table of contents')
+         > (0,0,1,0,1) table of contents section [Sphinx] > DEFAULT
+           (0,0,0,1,1) chapter [Sphinx] > DEFAULT
+      TableOfContents()   table of contents
+           > (0,0,0,0,2) table of contents [Sphinx] > default
+        TableOfContentsEntry('1	Alien de Gal Force	3')
+             > (0,0,0,1,2) toc level 1 [Sphinx] > table of contents
+            ReferenceField('1')
+                 > (0,0,0,1,4) toc entry number reference field [Sphinx] > linked reference
+                   (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('1')
+            Tab('	')
+            ReferenceField('Alien de Gal Force')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              MixedStyledText('Alien de Gal Force')
+                MixedStyledText('Alien de Gal Force')
+                  SingleStyledText('Alien de Gal Force')
+            Tab('	')
+            ReferenceField('3')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('3')
+        TableOfContentsEntry('2	Core space	5')
+             > (0,0,0,1,2) toc level 1 [Sphinx] > table of contents
+            ReferenceField('2')
+                 > (0,0,0,1,4) toc entry number reference field [Sphinx] > linked reference
+                   (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('2')
+            Tab('	')
+            ReferenceField('Core space')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              MixedStyledText('Core space')
+                MixedStyledText('Core space')
+                  SingleStyledText('Core space')
+            Tab('	')
+            ReferenceField('5')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('5')
+        TableOfContentsEntry('3	Gloomhaven	7')
+             > (0,0,0,1,2) toc level 1 [Sphinx] > table of contents
+            ReferenceField('3')
+                 > (0,0,0,1,4) toc entry number reference field [Sphinx] > linked reference
+                   (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('3')
+            Tab('	')
+            ReferenceField('Gloomhaven')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              MixedStyledText('Gloomhaven')
+                MixedStyledText('Gloomhaven')
+                  SingleStyledText('Gloomhaven')
+            Tab('	')
+            ReferenceField('7')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('7')
+        TableOfContentsEntry('4	Heroclix	9')
+             > (0,0,0,1,2) toc level 1 [Sphinx] > table of contents
+            ReferenceField('4')
+                 > (0,0,0,1,4) toc entry number reference field [Sphinx] > linked reference
+                   (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('4')
+            Tab('	')
+            ReferenceField('Heroclix')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              MixedStyledText('Heroclix')
+                MixedStyledText('Heroclix')
+                  SingleStyledText('Heroclix')
+            Tab('	')
+            ReferenceField('9')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('9')
+        TableOfContentsEntry('5	Heroscape	11')
+             > (0,0,0,1,2) toc level 1 [Sphinx] > table of contents
+            ReferenceField('5')
+                 > (0,0,0,1,4) toc entry number reference field [Sphinx] > linked reference
+                   (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('5')
+            Tab('	')
+            ReferenceField('Heroscape')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              MixedStyledText('Heroscape')
+                MixedStyledText('Heroscape')
+                  SingleStyledText('Heroscape')
+            Tab('	')
+            ReferenceField('11')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('11')
+        TableOfContentsEntry('6	Maladum	13')
+             > (0,0,0,1,2) toc level 1 [Sphinx] > table of contents
+            ReferenceField('6')
+                 > (0,0,0,1,4) toc entry number reference field [Sphinx] > linked reference
+                   (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('6')
+            Tab('	')
+            ReferenceField('Maladum')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              MixedStyledText('Maladum')
+                MixedStyledText('Maladum')
+                  SingleStyledText('Maladum')
+            Tab('	')
+            ReferenceField('13')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('13')
+        TableOfContentsEntry('7	Mémoire 44	15')
+             > (0,0,0,1,2) toc level 1 [Sphinx] > table of contents
+            ReferenceField('7')
+                 > (0,0,0,1,4) toc entry number reference field [Sphinx] > linked reference
+                   (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('7')
+            Tab('	')
+            ReferenceField('Mémoire 44')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              MixedStyledText('Mémoire 44')
+                MixedStyledText('Mémoire 44')
+                  SingleStyledText('Mémoire 44')
+            Tab('	')
+            ReferenceField('15')
+                 > (0,0,0,0,1) linked reference [Sphinx] > DEFAULT
+              SingleStyledText('15')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		i')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		i')
+          MixedStyledText('		i')
+            Tab('	')
+            Tab('	')
+            Field('i')
+              SingleStyledText('i')
+---------------------------------- page 1 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### ChainedContainer('column1')
+  StaticGroupedFlowables()
+    DocumentTree()   index.rst   <document>
+      DefinitionList(style='field list')   index.rst:12   <field_list>
+           > (0,0,1,0,2) field list [Sphinx] > DEFAULT
+             (0,0,0,0,2) definition list [Sphinx] > DEFAULT
+        LabeledFlowable()   index.rst:12   <field>
+             > (0,0,1,0,4) field list item [Sphinx] > DEFAULT
+               (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+          Paragraph('Date', style='field name')
+               > (0,0,2,0,6) field name [Sphinx] > default
+                 (0,0,0,0,2) body [Sphinx] > default
+              MixedStyledText('Date')
+                MixedStyledText('Date')   index.rst   <field_name>
+                  SingleStyledText('Date')
+          StaticGroupedFlowables()   <field_body>
+            Paragraph('2026-01-13')   index.rst:12   <paragraph>
+                 > (0,0,0,0,2) body [Sphinx] > default
+                MixedStyledText('2026-01-13')
+                  MixedStyledText('2026-01-13')
+                    SingleStyledText('2026-01-13')
+      Paragraph('Il y a beaucoup de catégories di...')   index.rst:14   <paragraph>
+           > (0,0,0,0,2) body [Sphinx] > default
+          MixedStyledText('Il y a beaucoup de catégories di...')
+            MixedStyledText('Il y a beaucoup de catégories di...')
+              SingleStyledText('Il y a beaucoup de catégories di...')
+          MixedStyledText('Il y a beaucoup de catégories di...')
+            MixedStyledText('Il y a beaucoup de catégories di...')
+              SingleStyledText('Il y a beaucoup de catégories di...')
+          MixedStyledText('Il y a beaucoup de catégories di...')
+            MixedStyledText('Il y a beaucoup de catégories di...')
+              SingleStyledText('Il y a beaucoup de catégories di...')
+      DefinitionList()   index.rst:18   <definition_list>
+           > (0,0,0,0,2) definition list [Sphinx] > DEFAULT
+        LabeledFlowable()   index.rst:18   <definition_list_item>
+             > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+          StaticGroupedFlowables(style='definition term')
+               > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+            Paragraph('Le Dungeon crawler')
+                 > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                   (0,0,0,0,2) body [Sphinx] > default
+                MixedStyledText('Le Dungeon crawler')
+                  MixedStyledText('Le Dungeon crawler')   index.rst:18   <term>
+                    SingleStyledText('Le Dungeon crawler')
+          StaticGroupedFlowables(style='definition')   index.rst:19   <definition>
+               > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+            Paragraph('Tel que “Heroes Quests” où les j...')   index.rst:19   <paragraph>
+                 > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                   (0,0,0,0,2) body [Sphinx] > default
+                MixedStyledText('Tel que “Heroes Quests” où les j...')
+                  MixedStyledText('Tel que “Heroes Quests” où les j...')
+                    SingleStyledText('Tel que “Heroes Quests” où les j...')
+                MixedStyledText('Tel que “Heroes Quests” où les j...')
+                  MixedStyledText('Tel que “Heroes Quests” où les j...')
+                    SingleStyledText('Tel que “Heroes Quests” où les j...')
+        LabeledFlowable()   index.rst:23   <definition_list_item>
+             > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+          StaticGroupedFlowables(style='definition term')
+               > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+            Paragraph('Escarmouche')
+                 > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                   (0,0,0,0,2) body [Sphinx] > default
+                MixedStyledText('Escarmouche')
+                  MixedStyledText('Escarmouche')   index.rst:23   <term>
+                    SingleStyledText('Escarmouche')
+          StaticGroupedFlowables(style='definition')   index.rst:24   <definition>
+               > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+            Paragraph('Les joueurs incarnent des person...')   index.rst:24   <paragraph>
+                 > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                   (0,0,0,0,2) body [Sphinx] > default
+                MixedStyledText('Les joueurs incarnent des person...')
+                  MixedStyledText('Les joueurs incarnent des person...')
+                    SingleStyledText('Les joueurs incarnent des person...')
+                MixedStyledText('Les joueurs incarnent des person...')
+                  MixedStyledText('Les joueurs incarnent des person...')
+                    SingleStyledText('Les joueurs incarnent des person...')
+            Paragraph('Heroclix et Zombicide sont deux ...')   index.rst:28   <paragraph>
+                 > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                   (0,0,0,0,2) body [Sphinx] > default
+                MixedStyledText('Heroclix et Zombicide sont deux ...')
+                  MixedStyledText('Heroclix et Zombicide sont deux ...')
+                    SingleStyledText('Heroclix et Zombicide sont deux ...')
+      Admonition(id='%index#id1')   index.rst:31   <todo_node>
+           > (0,0,0,0,2) admonition [Sphinx] > DEFAULT
+        Paragraph('Todo', style='title')
+             > (0,0,1,0,4) admonition title [Sphinx] > body
+               (0,0,1,0,2) title [Sphinx] > default
+               (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Todo')
+              MixedStyledText('Todo')   index.rst:31   <title>
+                SingleStyledText('Todo')
+        Paragraph('Quelques sites de revues où l’on...')   index.rst:32   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Quelques sites de revues où l’on...')
+              MixedStyledText('Quelques sites de revues où l’on...')
+                SingleStyledText('Quelques sites de revues où l’on...')
+        List(style='bulleted')   index.rst:34   <bullet_list>
+             > (0,0,1,0,2) bulleted list [Sphinx] > enumerated list
+          ListItem()   index.rst:34   <list_item>
+               x (0,0,1,0,4) bulleted list item
+            ListItemLabel('•')
+                 > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                   (0,0,0,0,2) list item label [Sphinx] > default
+                MixedStyledText('•')
+                  SingleStyledText('')
+                  SingleStyledText('•')
+                  SingleStyledText('')
+            StaticGroupedFlowables()
+                 > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+              Paragraph('https://boardgamegeek.com/browse...')   index.rst:34   <paragraph>
+                   > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('https://boardgamegeek.com/browse...')
+                    MixedStyledText('https://boardgamegeek.com/browse...')
+                      MixedStyledText('https://boardgamegeek.com/browse...', style='external link')   index.rst   <reference>
+                           > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                        SingleStyledText('https://boardgamegeek.com/browse...')
+                      SingleStyledText(' (très conséquent mais tout en a...')
+          ListItem()   index.rst:35   <list_item>
+               x (0,0,1,0,4) bulleted list item
+            ListItemLabel('•')
+                 > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                   (0,0,0,0,2) list item label [Sphinx] > default
+                MixedStyledText('•')
+                  SingleStyledText('')
+                  SingleStyledText('•')
+                  SingleStyledText('')
+            StaticGroupedFlowables()
+                 > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+              Paragraph('https://gusandco.net/2021/05/23/...')   index.rst:35   <paragraph>
+                   > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('https://gusandco.net/2021/05/23/...')
+                    MixedStyledText('https://gusandco.net/2021/05/23/...')
+                      MixedStyledText('https://gusandco.net/2021/05/23/...', style='external link')   index.rst   <reference>
+                           > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                        SingleStyledText('https://gusandco.net/2021/05/23/...')
+          ListItem()   index.rst:36   <list_item>
+               x (0,0,1,0,4) bulleted list item
+            ListItemLabel('•')
+                 > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                   (0,0,0,0,2) list item label [Sphinx] > default
+                MixedStyledText('•')
+                  SingleStyledText('')
+                  SingleStyledText('•')
+                  SingleStyledText('')
+            StaticGroupedFlowables()
+                 > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+              Paragraph('https://www.lessouterrainsoublie...')   index.rst:36   <paragraph>
+                   > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('https://www.lessouterrainsoublie...')
+                    MixedStyledText('https://www.lessouterrainsoublie...')
+                      MixedStyledText('https://www.lessouterrainsoublie...', style='external link')   index.rst   <reference>
+                           > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                        SingleStyledText('https://www.lessouterrainsoublie...')
+          ListItem()   index.rst:37   <list_item>
+               x (0,0,1,0,4) bulleted list item
+            ListItemLabel('•')
+                 > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                   (0,0,0,0,2) list item label [Sphinx] > default
+                MixedStyledText('•')
+                  SingleStyledText('')
+                  SingleStyledText('•')
+                  SingleStyledText('')
+            StaticGroupedFlowables()
+                 > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+              Paragraph('https://dystopeek.fr/category/jo...')   index.rst:37   <paragraph>
+                   > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('https://dystopeek.fr/category/jo...')
+                    MixedStyledText('https://dystopeek.fr/category/jo...')
+                      MixedStyledText('https://dystopeek.fr/category/jo...', style='external link')   index.rst   <reference>
+                           > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                        SingleStyledText('https://dystopeek.fr/category/jo...')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		1')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		1')
+          MixedStyledText('		1')
+            Tab('	')
+            Tab('	')
+            Field('1')
+              SingleStyledText('1')
+---------------------------------- page 2 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### DownExpandingContainer('floats')
+  StaticGroupedFlowables()
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+#### UpExpandingContainer('header')
+  StaticGroupedFlowables()
+    Header('Jeux de plateau documentation, R...')
+         > (0,0,0,0,2) header [Sphinx] > header_footer
+        MixedStyledText('Jeux de plateau documentation, R...')
+          MixedStyledText('Jeux de plateau documentation, R...')
+            Field('Jeux de plateau documentation')
+              SingleStyledText('Jeux de plateau documentation')
+            SingleStyledText(', ')
+            Field('Release 0.1.0')
+              SingleStyledText('Release 0.1.0')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('2		Chapter ​.  ​')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('2		Chapter ​.  ​')
+          MixedStyledText('2		Chapter ​.  ​')
+            Field('2')
+              SingleStyledText('2')
+            Tab('	')
+            Tab('	')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+            Field('​')
+              SingleStyledText('​')
+            SingleStyledText('.  ')
+            Field('​')
+              SingleStyledText('​')
+---------------------------------- page 3 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### FlowablesContainer('chapter title')
+  Paragraph('Chapter 1', style='body matter chapter label')
+       > (0,0,1,0,2) body matter chapter label [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      MixedStyledText('Chapter 1')
+        MixedStyledText('Chapter 1')
+          MixedStyledText('Chapter ')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+          Field('1', style='number')
+               > (0,0,2,0,3) body matter chapter number [Sphinx] > DEFAULT
+            SingleStyledText('1')
+  Paragraph('Alien de Gal Force', style='body matter chapter title')
+       > (0,0,1,0,2) body matter chapter title [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      Field('Alien de Gal Force')
+        MixedStyledText('Alien de Gal Force')
+          MixedStyledText('Alien de Gal Force')
+            SingleStyledText('Alien de Gal Force')
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+      Section(id='alien-de-gal-force')   index.rst:41   <section>
+           > (0,0,0,1,4) content chapter [Sphinx] > chapter
+             (0,0,0,1,2) chapter [Sphinx] > DEFAULT
+        DefinitionList()   index.rst:43   <definition_list>
+             > (0,0,0,0,2) definition list [Sphinx] > DEFAULT
+          LabeledFlowable()   index.rst:43   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Type')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Type')
+                    MixedStyledText('Type')   index.rst:43   <term>
+                      SingleStyledText('Type')
+            StaticGroupedFlowables(style='definition')   index.rst:44   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              Paragraph('Escarmouche')   index.rst:44   <paragraph>
+                   > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Escarmouche')
+                    MixedStyledText('Escarmouche')
+                      SingleStyledText('Escarmouche')
+          LabeledFlowable()   index.rst:45   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Lien(s)')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Lien(s)')
+                    MixedStyledText('Lien(s)')   index.rst:45   <term>
+                      SingleStyledText('Lien(s)')
+            StaticGroupedFlowables(style='definition')   index.rst:46   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              Paragraph('https://paradoxetemporel.fr/3049...')   index.rst:46   <paragraph>
+                   > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('https://paradoxetemporel.fr/3049...')
+                    MixedStyledText('https://paradoxetemporel.fr/3049...')
+                      MixedStyledText('https://paradoxetemporel.fr/3049...', style='external link')   <reference>
+                           > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                        SingleStyledText('https://paradoxetemporel.fr/3049...')
+        Paragraph('Un Dungeon crawler dans le monde...')   index.rst:48   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Un Dungeon crawler dans le monde...')
+              MixedStyledText('Un Dungeon crawler dans le monde...')
+                SingleStyledText('Un Dungeon crawler dans le monde...')
+            MixedStyledText('Un Dungeon crawler dans le monde...')
+              MixedStyledText('Un Dungeon crawler dans le monde...')
+                SingleStyledText('Un Dungeon crawler dans le monde...')
+        Paragraph('En résumé il y a des objectifs à...')   index.rst:52   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('En résumé il y a des objectifs à...')
+              MixedStyledText('En résumé il y a des objectifs à...')
+                SingleStyledText('En résumé il y a des objectifs à...')
+            MixedStyledText('En résumé il y a des objectifs à...')
+              MixedStyledText('En résumé il y a des objectifs à...')
+                SingleStyledText('En résumé il y a des objectifs à...')
+            MixedStyledText('En résumé il y a des objectifs à...')
+              MixedStyledText('En résumé il y a des objectifs à...')
+                SingleStyledText('En résumé il y a des objectifs à...')
+        Paragraph('Le jeu de base et deux extension...')   index.rst:56   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Le jeu de base et deux extension...')
+              MixedStyledText('Le jeu de base et deux extension...')
+                SingleStyledText('Le jeu de base et deux extension...')
+        Paragraph('Le contenu du jeu est de bonne f...')   index.rst:59   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Le contenu du jeu est de bonne f...')
+              MixedStyledText('Le contenu du jeu est de bonne f...')
+                SingleStyledText('Le contenu du jeu est de bonne f...')
+            MixedStyledText('Le contenu du jeu est de bonne f...')
+              MixedStyledText('Le contenu du jeu est de bonne f...')
+                SingleStyledText('Le contenu du jeu est de bonne f...')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		3')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		3')
+          MixedStyledText('		3')
+            Tab('	')
+            Tab('	')
+            Field('3')
+              SingleStyledText('3')
+---------------------------------- page 4 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### DownExpandingContainer('floats')
+  StaticGroupedFlowables()
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+#### UpExpandingContainer('header')
+  StaticGroupedFlowables()
+    Header('Jeux de plateau documentation, R...')
+         > (0,0,0,0,2) header [Sphinx] > header_footer
+        MixedStyledText('Jeux de plateau documentation, R...')
+          MixedStyledText('Jeux de plateau documentation, R...')
+            Field('Jeux de plateau documentation')
+              SingleStyledText('Jeux de plateau documentation')
+            SingleStyledText(', ')
+            Field('Release 0.1.0')
+              SingleStyledText('Release 0.1.0')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('4		Chapter 1.  Alien de Gal Forc...')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('4		Chapter 1.  Alien de Gal Forc...')
+          MixedStyledText('4		Chapter 1.  Alien de Gal Forc...')
+            Field('4')
+              SingleStyledText('4')
+            Tab('	')
+            Tab('	')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+            Field('1')
+              SingleStyledText('1')
+            SingleStyledText('.  ')
+            Field('Alien de Gal Force')
+              MixedStyledText('Alien de Gal Force')
+                MixedStyledText('Alien de Gal Force')
+                  SingleStyledText('Alien de Gal Force')
+---------------------------------- page 5 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### FlowablesContainer('chapter title')
+  Paragraph('Chapter 2', style='body matter chapter label')
+       > (0,0,1,0,2) body matter chapter label [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      MixedStyledText('Chapter 2')
+        MixedStyledText('Chapter 2')
+          MixedStyledText('Chapter ')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+          Field('2', style='number')
+               > (0,0,2,0,3) body matter chapter number [Sphinx] > DEFAULT
+            SingleStyledText('2')
+  Paragraph('Core space', style='body matter chapter title')
+       > (0,0,1,0,2) body matter chapter title [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      Field('Core space')
+        MixedStyledText('Core space')
+          MixedStyledText('Core space')
+            SingleStyledText('Core space')
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+      Section(id='core-space')   index.rst:64   <section>
+           > (0,0,0,1,4) content chapter [Sphinx] > chapter
+             (0,0,0,1,2) chapter [Sphinx] > DEFAULT
+        DefinitionList()   index.rst:66   <definition_list>
+             > (0,0,0,0,2) definition list [Sphinx] > DEFAULT
+          LabeledFlowable()   index.rst:66   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Type')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Type')
+                    MixedStyledText('Type')   index.rst:66   <term>
+                      SingleStyledText('Type')
+            StaticGroupedFlowables(style='definition')   index.rst:67   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              Paragraph('Dungeon crawler')   index.rst:67   <paragraph>
+                   > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Dungeon crawler')
+                    MixedStyledText('Dungeon crawler')
+                      SingleStyledText('Dungeon crawler')
+          LabeledFlowable()   index.rst:68   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Lien(s)')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Lien(s)')
+                    MixedStyledText('Lien(s)')   index.rst:68   <term>
+                      SingleStyledText('Lien(s)')
+            StaticGroupedFlowables(style='definition')   index.rst:69   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              List(style='bulleted')   index.rst:69   <bullet_list>
+                   > (0,0,1,0,2) bulleted list [Sphinx] > enumerated list
+                ListItem()   index.rst:69   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://www.conso-mag.com/core-s...')   index.rst:69   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://www.conso-mag.com/core-s...')
+                          MixedStyledText('https://www.conso-mag.com/core-s...')
+                            MixedStyledText('https://www.conso-mag.com/core-s...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://www.conso-mag.com/core-s...')
+                ListItem()   index.rst:70   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://www.unificationfrance.co...')   index.rst:70   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://www.unificationfrance.co...')
+                          MixedStyledText('https://www.unificationfrance.co...')
+                            MixedStyledText('https://www.unificationfrance.co...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://www.unificationfrance.co...')
+        Paragraph('Un Dungeon crawler qui offrirait...')   index.rst:72   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Un Dungeon crawler qui offrirait...')
+              MixedStyledText('Un Dungeon crawler qui offrirait...')
+                SingleStyledText('Un Dungeon crawler qui offrirait...')
+        Paragraph('Le jeu de base ne contient que d...')   index.rst:74   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Le jeu de base ne contient que d...')
+              MixedStyledText('Le jeu de base ne contient que d...')
+                SingleStyledText('Le jeu de base ne contient que d...')
+            MixedStyledText('Le jeu de base ne contient que d...')
+              MixedStyledText('Le jeu de base ne contient que d...')
+                SingleStyledText('Le jeu de base ne contient que d...')
+            MixedStyledText('Le jeu de base ne contient que d...')
+              MixedStyledText('Le jeu de base ne contient que d...')
+                SingleStyledText('Le jeu de base ne contient que d...')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		5')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		5')
+          MixedStyledText('		5')
+            Tab('	')
+            Tab('	')
+            Field('5')
+              SingleStyledText('5')
+---------------------------------- page 6 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### DownExpandingContainer('floats')
+  StaticGroupedFlowables()
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+#### UpExpandingContainer('header')
+  StaticGroupedFlowables()
+    Header('Jeux de plateau documentation, R...')
+         > (0,0,0,0,2) header [Sphinx] > header_footer
+        MixedStyledText('Jeux de plateau documentation, R...')
+          MixedStyledText('Jeux de plateau documentation, R...')
+            Field('Jeux de plateau documentation')
+              SingleStyledText('Jeux de plateau documentation')
+            SingleStyledText(', ')
+            Field('Release 0.1.0')
+              SingleStyledText('Release 0.1.0')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('6		Chapter 2.  Core space')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('6		Chapter 2.  Core space')
+          MixedStyledText('6		Chapter 2.  Core space')
+            Field('6')
+              SingleStyledText('6')
+            Tab('	')
+            Tab('	')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+            Field('2')
+              SingleStyledText('2')
+            SingleStyledText('.  ')
+            Field('Core space')
+              MixedStyledText('Core space')
+                MixedStyledText('Core space')
+                  SingleStyledText('Core space')
+---------------------------------- page 7 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### FlowablesContainer('chapter title')
+  Paragraph('Chapter 3', style='body matter chapter label')
+       > (0,0,1,0,2) body matter chapter label [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      MixedStyledText('Chapter 3')
+        MixedStyledText('Chapter 3')
+          MixedStyledText('Chapter ')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+          Field('3', style='number')
+               > (0,0,2,0,3) body matter chapter number [Sphinx] > DEFAULT
+            SingleStyledText('3')
+  Paragraph('Gloomhaven', style='body matter chapter title')
+       > (0,0,1,0,2) body matter chapter title [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      Field('Gloomhaven')
+        MixedStyledText('Gloomhaven')
+          MixedStyledText('Gloomhaven')
+            SingleStyledText('Gloomhaven')
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+      Section(id='gloomhaven')   index.rst:80   <section>
+           > (0,0,0,1,4) content chapter [Sphinx] > chapter
+             (0,0,0,1,2) chapter [Sphinx] > DEFAULT
+        DefinitionList()   index.rst:82   <definition_list>
+             > (0,0,0,0,2) definition list [Sphinx] > DEFAULT
+          LabeledFlowable()   index.rst:82   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Type')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Type')
+                    MixedStyledText('Type')   index.rst:82   <term>
+                      SingleStyledText('Type')
+            StaticGroupedFlowables(style='definition')   index.rst:83   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              Paragraph('Dungeon crawler')   index.rst:83   <paragraph>
+                   > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Dungeon crawler')
+                    MixedStyledText('Dungeon crawler')
+                      SingleStyledText('Dungeon crawler')
+          LabeledFlowable()   index.rst:84   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Lien(s)')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Lien(s)')
+                    MixedStyledText('Lien(s)')   index.rst:84   <term>
+                      SingleStyledText('Lien(s)')
+            StaticGroupedFlowables(style='definition')   index.rst:85   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              List(style='bulleted')   index.rst:85   <bullet_list>
+                   > (0,0,1,0,2) bulleted list [Sphinx] > enumerated list
+                ListItem()   index.rst:85   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://www.vindjeu.eu/prd/2018/...')   index.rst:85   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://www.vindjeu.eu/prd/2018/...')
+                          MixedStyledText('https://www.vindjeu.eu/prd/2018/...')
+                            MixedStyledText('https://www.vindjeu.eu/prd/2018/...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://www.vindjeu.eu/prd/2018/...')
+                ListItem()   index.rst:86   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://ludovox.fr/test/test-de-...')   index.rst:86   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://ludovox.fr/test/test-de-...')
+                          MixedStyledText('https://ludovox.fr/test/test-de-...')
+                            MixedStyledText('https://ludovox.fr/test/test-de-...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://ludovox.fr/test/test-de-...')
+        Paragraph('Un jeu des années 2010 qui sembl...')   index.rst:88   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Un jeu des années 2010 qui sembl...')
+              MixedStyledText('Un jeu des années 2010 qui sembl...')
+                SingleStyledText('Un jeu des années 2010 qui sembl...')
+            MixedStyledText('Un jeu des années 2010 qui sembl...')
+              MixedStyledText('Un jeu des années 2010 qui sembl...')
+                SingleStyledText('Un jeu des années 2010 qui sembl...')
+            MixedStyledText('Un jeu des années 2010 qui sembl...')
+              MixedStyledText('Un jeu des années 2010 qui sembl...')
+                SingleStyledText('Un jeu des années 2010 qui sembl...')
+        Paragraph('Le jeu a aussi eu une suite nomm...')   index.rst:92   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Le jeu a aussi eu une suite nomm...')
+              MixedStyledText('Le jeu a aussi eu une suite nomm...')
+                SingleStyledText('Le jeu a aussi eu une suite nomm...')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		7')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		7')
+          MixedStyledText('		7')
+            Tab('	')
+            Tab('	')
+            Field('7')
+              SingleStyledText('7')
+---------------------------------- page 8 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### DownExpandingContainer('floats')
+  StaticGroupedFlowables()
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+#### UpExpandingContainer('header')
+  StaticGroupedFlowables()
+    Header('Jeux de plateau documentation, R...')
+         > (0,0,0,0,2) header [Sphinx] > header_footer
+        MixedStyledText('Jeux de plateau documentation, R...')
+          MixedStyledText('Jeux de plateau documentation, R...')
+            Field('Jeux de plateau documentation')
+              SingleStyledText('Jeux de plateau documentation')
+            SingleStyledText(', ')
+            Field('Release 0.1.0')
+              SingleStyledText('Release 0.1.0')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('8		Chapter 3.  Gloomhaven')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('8		Chapter 3.  Gloomhaven')
+          MixedStyledText('8		Chapter 3.  Gloomhaven')
+            Field('8')
+              SingleStyledText('8')
+            Tab('	')
+            Tab('	')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+            Field('3')
+              SingleStyledText('3')
+            SingleStyledText('.  ')
+            Field('Gloomhaven')
+              MixedStyledText('Gloomhaven')
+                MixedStyledText('Gloomhaven')
+                  SingleStyledText('Gloomhaven')
+---------------------------------- page 9 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### FlowablesContainer('chapter title')
+  Paragraph('Chapter 4', style='body matter chapter label')
+       > (0,0,1,0,2) body matter chapter label [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      MixedStyledText('Chapter 4')
+        MixedStyledText('Chapter 4')
+          MixedStyledText('Chapter ')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+          Field('4', style='number')
+               > (0,0,2,0,3) body matter chapter number [Sphinx] > DEFAULT
+            SingleStyledText('4')
+  Paragraph('Heroclix', style='body matter chapter title')
+       > (0,0,1,0,2) body matter chapter title [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      Field('Heroclix')
+        MixedStyledText('Heroclix')
+          MixedStyledText('Heroclix')
+            SingleStyledText('Heroclix')
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+      Section(id='heroclix')   index.rst:97   <section>
+           > (0,0,0,1,4) content chapter [Sphinx] > chapter
+             (0,0,0,1,2) chapter [Sphinx] > DEFAULT
+        DefinitionList()   index.rst:99   <definition_list>
+             > (0,0,0,0,2) definition list [Sphinx] > DEFAULT
+          LabeledFlowable()   index.rst:99   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Type')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Type')
+                    MixedStyledText('Type')   index.rst:99   <term>
+                      SingleStyledText('Type')
+            StaticGroupedFlowables(style='definition')   index.rst:100   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              Paragraph('Escarmouche')   index.rst:100   <paragraph>
+                   > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Escarmouche')
+                    MixedStyledText('Escarmouche')
+                      SingleStyledText('Escarmouche')
+          LabeledFlowable()   index.rst:101   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Lien(s)')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Lien(s)')
+                    MixedStyledText('Lien(s)')   index.rst:101   <term>
+                      SingleStyledText('Lien(s)')
+            StaticGroupedFlowables(style='definition')   index.rst:102   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              List(style='bulleted')   index.rst:102   <bullet_list>
+                   > (0,0,1,0,2) bulleted list [Sphinx] > enumerated list
+                ListItem()   index.rst:102   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://fr.wikipedia.org/wiki/He...')   index.rst:102   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://fr.wikipedia.org/wiki/He...')
+                          MixedStyledText('https://fr.wikipedia.org/wiki/He...')
+                            MixedStyledText('https://fr.wikipedia.org/wiki/He...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://fr.wikipedia.org/wiki/He...')
+                ListItem()   index.rst:103   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://www.scifi-universe.com/c...')   index.rst:103   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://www.scifi-universe.com/c...')
+                          MixedStyledText('https://www.scifi-universe.com/c...')
+                            MixedStyledText('https://www.scifi-universe.com/c...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://www.scifi-universe.com/c...')
+        Paragraph('Un jeu d’escarmouche de personna...')   index.rst:105   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Un jeu d’escarmouche de personna...')
+              MixedStyledText('Un jeu d’escarmouche de personna...')
+                SingleStyledText('Un jeu d’escarmouche de personna...')
+            MixedStyledText('Un jeu d’escarmouche de personna...')
+              MixedStyledText('Un jeu d’escarmouche de personna...')
+                SingleStyledText('Un jeu d’escarmouche de personna...')
+        Paragraph('Il y a eu plusieurs évolutions d...')   index.rst:108   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Il y a eu plusieurs évolutions d...')
+              MixedStyledText('Il y a eu plusieurs évolutions d...')
+                SingleStyledText('Il y a eu plusieurs évolutions d...')
+            MixedStyledText('Il y a eu plusieurs évolutions d...')
+              MixedStyledText('Il y a eu plusieurs évolutions d...')
+                SingleStyledText('Il y a eu plusieurs évolutions d...')
+            MixedStyledText('Il y a eu plusieurs évolutions d...')
+              MixedStyledText('Il y a eu plusieurs évolutions d...')
+                SingleStyledText('Il y a eu plusieurs évolutions d...')
+        Paragraph('Les principes sont assez simples...')   index.rst:113   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Les principes sont assez simples...')
+              MixedStyledText('Les principes sont assez simples...')
+                SingleStyledText('Les principes sont assez simples...')
+            MixedStyledText('Les principes sont assez simples...')
+              MixedStyledText('Les principes sont assez simples...')
+                SingleStyledText('Les principes sont assez simples...')
+            MixedStyledText('Les principes sont assez simples...')
+              MixedStyledText('Les principes sont assez simples...')
+                SingleStyledText('Les principes sont assez simples...')
+            MixedStyledText('Les principes sont assez simples...')
+              MixedStyledText('Les principes sont assez simples...')
+                SingleStyledText('Les principes sont assez simples...')
+        Paragraph('Une des particularité du jeu est...')   index.rst:118   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Une des particularité du jeu est...')
+              MixedStyledText('Une des particularité du jeu est...')
+                SingleStyledText('Une des particularité du jeu est...')
+            MixedStyledText('Une des particularité du jeu est...')
+              MixedStyledText('Une des particularité du jeu est...')
+                SingleStyledText('Une des particularité du jeu est...')
+        Admonition()   index.rst:121   <note>
+             > (0,0,0,1,2) note admonition [Sphinx] > builtin admonition
+               (0,0,0,0,2) admonition [Sphinx] > DEFAULT
+          AdmonitionTitleParagraph('NoteAprès mon époque Magic the G...')   index.rst:122   <paragraph>
+               x (1,0,0,1,4) note admonition title paragraph
+               x (1,0,0,0,4) admonition title paragraph
+               > (0,0,0,0,1) body [Sphinx] > default
+              MixedStyledText('NoteAprès mon époque Magic the G...')
+                MixedStyledText('NoteAprès mon époque Magic the G...')
+                  MixedStyledText('Note', style='inline title')
+                       x (0,0,1,1,3) note admonition inline title
+                       > (0,0,1,0,3) admonition inline title [Sphinx] > admonition title
+                    SingleStyledText('Note')
+                  MixedStyledText('Après mon époque Magic the Gathe...')
+                    MixedStyledText('Après mon époque Magic the Gathe...')
+                      SingleStyledText('Après mon époque Magic the Gathe...')
+              MixedStyledText('NoteAprès mon époque Magic the G...')
+                MixedStyledText('NoteAprès mon époque Magic the G...')
+                  MixedStyledText('Note', style='inline title')
+                       x (0,0,1,1,3) note admonition inline title
+                       > (0,0,1,0,3) admonition inline title [Sphinx] > admonition title
+                    SingleStyledText('Note')
+                  MixedStyledText('Après mon époque Magic the Gathe...')
+                    MixedStyledText('Après mon époque Magic the Gathe...')
+                      SingleStyledText('Après mon époque Magic the Gathe...')
+              MixedStyledText('NoteAprès mon époque Magic the G...')
+                MixedStyledText('NoteAprès mon époque Magic the G...')
+                  MixedStyledText('Note', style='inline title')
+                       x (0,0,1,1,3) note admonition inline title
+                       > (0,0,1,0,3) admonition inline title [Sphinx] > admonition title
+                    SingleStyledText('Note')
+                  MixedStyledText('Après mon époque Magic the Gathe...')
+                    MixedStyledText('Après mon époque Magic the Gathe...')
+                      SingleStyledText('Après mon époque Magic the Gathe...')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		9')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		9')
+          MixedStyledText('		9')
+            Tab('	')
+            Tab('	')
+            Field('9')
+              SingleStyledText('9')
+---------------------------------- page 10 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### DownExpandingContainer('floats')
+  StaticGroupedFlowables()
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+#### UpExpandingContainer('header')
+  StaticGroupedFlowables()
+    Header('Jeux de plateau documentation, R...')
+         > (0,0,0,0,2) header [Sphinx] > header_footer
+        MixedStyledText('Jeux de plateau documentation, R...')
+          MixedStyledText('Jeux de plateau documentation, R...')
+            Field('Jeux de plateau documentation')
+              SingleStyledText('Jeux de plateau documentation')
+            SingleStyledText(', ')
+            Field('Release 0.1.0')
+              SingleStyledText('Release 0.1.0')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('10		Chapter 4.  Heroclix')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('10		Chapter 4.  Heroclix')
+          MixedStyledText('10		Chapter 4.  Heroclix')
+            Field('10')
+              SingleStyledText('10')
+            Tab('	')
+            Tab('	')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+            Field('4')
+              SingleStyledText('4')
+            SingleStyledText('.  ')
+            Field('Heroclix')
+              MixedStyledText('Heroclix')
+                MixedStyledText('Heroclix')
+                  SingleStyledText('Heroclix')
+---------------------------------- page 11 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### FlowablesContainer('chapter title')
+  Paragraph('Chapter 5', style='body matter chapter label')
+       > (0,0,1,0,2) body matter chapter label [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      MixedStyledText('Chapter 5')
+        MixedStyledText('Chapter 5')
+          MixedStyledText('Chapter ')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+          Field('5', style='number')
+               > (0,0,2,0,3) body matter chapter number [Sphinx] > DEFAULT
+            SingleStyledText('5')
+  Paragraph('Heroscape', style='body matter chapter title')
+       > (0,0,1,0,2) body matter chapter title [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      Field('Heroscape')
+        MixedStyledText('Heroscape')
+          MixedStyledText('Heroscape')
+            SingleStyledText('Heroscape')
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+      Section(id='heroscape')   index.rst:129   <section>
+           > (0,0,0,1,4) content chapter [Sphinx] > chapter
+             (0,0,0,1,2) chapter [Sphinx] > DEFAULT
+        DefinitionList()   index.rst:131   <definition_list>
+             > (0,0,0,0,2) definition list [Sphinx] > DEFAULT
+          LabeledFlowable()   index.rst:131   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Type')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Type')
+                    MixedStyledText('Type')   index.rst:131   <term>
+                      SingleStyledText('Type')
+            StaticGroupedFlowables(style='definition')   index.rst:132   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              Paragraph('Escarmouche')   index.rst:132   <paragraph>
+                   > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Escarmouche')
+                    MixedStyledText('Escarmouche')
+                      SingleStyledText('Escarmouche')
+          LabeledFlowable()   index.rst:133   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Lien(s)')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Lien(s)')
+                    MixedStyledText('Lien(s)')   index.rst:133   <term>
+                      SingleStyledText('Lien(s)')
+            StaticGroupedFlowables(style='definition')   index.rst:134   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              List(style='bulleted')   index.rst:134   <bullet_list>
+                   > (0,0,1,0,2) bulleted list [Sphinx] > enumerated list
+                ListItem()   index.rst:134   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://fr.wikipedia.org/wiki/He...')   index.rst:134   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://fr.wikipedia.org/wiki/He...')
+                          MixedStyledText('https://fr.wikipedia.org/wiki/He...')
+                            MixedStyledText('https://fr.wikipedia.org/wiki/He...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://fr.wikipedia.org/wiki/He...')
+                ListItem()   index.rst:135   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('http://www.cyberfab.fr/heroscape...')   index.rst:135   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('http://www.cyberfab.fr/heroscape...')
+                          MixedStyledText('http://www.cyberfab.fr/heroscape...')
+                            MixedStyledText('http://www.cyberfab.fr/heroscape...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('http://www.cyberfab.fr/heroscape...')
+        Paragraph('Comparativement à Heroclix, les ...')   index.rst:137   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Comparativement à Heroclix, les ...')
+              MixedStyledText('Comparativement à Heroclix, les ...')
+                SingleStyledText('Comparativement à Heroclix, les ...')
+        Paragraph('L’univers du jeu mêle Heroic fan...')   index.rst:140   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('L’univers du jeu mêle Heroic fan...')
+              MixedStyledText('L’univers du jeu mêle Heroic fan...')
+                SingleStyledText('L’univers du jeu mêle Heroic fan...')
+        Paragraph('Sorti initialement en 2004 par M...')   index.rst:142   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Sorti initialement en 2004 par M...')
+              MixedStyledText('Sorti initialement en 2004 par M...')
+                SingleStyledText('Sorti initialement en 2004 par M...')
+            MixedStyledText('Sorti initialement en 2004 par M...')
+              MixedStyledText('Sorti initialement en 2004 par M...')
+                SingleStyledText('Sorti initialement en 2004 par M...')
+            MixedStyledText('Sorti initialement en 2004 par M...')
+              MixedStyledText('Sorti initialement en 2004 par M...')
+                SingleStyledText('Sorti initialement en 2004 par M...')
+        Admonition()   index.rst:147   <note>
+             > (0,0,0,1,2) note admonition [Sphinx] > builtin admonition
+               (0,0,0,0,2) admonition [Sphinx] > DEFAULT
+          AdmonitionTitleParagraph('NoteUn jeu que j’ai acheté après...')   index.rst:148   <paragraph>
+               x (1,0,0,1,4) note admonition title paragraph
+               x (1,0,0,0,4) admonition title paragraph
+               > (0,0,0,0,1) body [Sphinx] > default
+              MixedStyledText('NoteUn jeu que j’ai acheté après...')
+                MixedStyledText('NoteUn jeu que j’ai acheté après...')
+                  MixedStyledText('Note', style='inline title')
+                       x (0,0,1,1,3) note admonition inline title
+                       > (0,0,1,0,3) admonition inline title [Sphinx] > admonition title
+                    SingleStyledText('Note')
+                  MixedStyledText('Un jeu que j’ai acheté après Her...')
+                    MixedStyledText('Un jeu que j’ai acheté après Her...')
+                      SingleStyledText('Un jeu que j’ai acheté après Her...')
+              MixedStyledText('NoteUn jeu que j’ai acheté après...')
+                MixedStyledText('NoteUn jeu que j’ai acheté après...')
+                  MixedStyledText('Note', style='inline title')
+                       x (0,0,1,1,3) note admonition inline title
+                       > (0,0,1,0,3) admonition inline title [Sphinx] > admonition title
+                    SingleStyledText('Note')
+                  MixedStyledText('Un jeu que j’ai acheté après Her...')
+                    MixedStyledText('Un jeu que j’ai acheté après Her...')
+                      SingleStyledText('Un jeu que j’ai acheté après Her...')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		11')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		11')
+          MixedStyledText('		11')
+            Tab('	')
+            Tab('	')
+            Field('11')
+              SingleStyledText('11')
+---------------------------------- page 12 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### DownExpandingContainer('floats')
+  StaticGroupedFlowables()
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+#### UpExpandingContainer('header')
+  StaticGroupedFlowables()
+    Header('Jeux de plateau documentation, R...')
+         > (0,0,0,0,2) header [Sphinx] > header_footer
+        MixedStyledText('Jeux de plateau documentation, R...')
+          MixedStyledText('Jeux de plateau documentation, R...')
+            Field('Jeux de plateau documentation')
+              SingleStyledText('Jeux de plateau documentation')
+            SingleStyledText(', ')
+            Field('Release 0.1.0')
+              SingleStyledText('Release 0.1.0')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('12		Chapter 5.  Heroscape')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('12		Chapter 5.  Heroscape')
+          MixedStyledText('12		Chapter 5.  Heroscape')
+            Field('12')
+              SingleStyledText('12')
+            Tab('	')
+            Tab('	')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+            Field('5')
+              SingleStyledText('5')
+            SingleStyledText('.  ')
+            Field('Heroscape')
+              MixedStyledText('Heroscape')
+                MixedStyledText('Heroscape')
+                  SingleStyledText('Heroscape')
+---------------------------------- page 13 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### FlowablesContainer('chapter title')
+  Paragraph('Chapter 6', style='body matter chapter label')
+       > (0,0,1,0,2) body matter chapter label [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      MixedStyledText('Chapter 6')
+        MixedStyledText('Chapter 6')
+          MixedStyledText('Chapter ')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+          Field('6', style='number')
+               > (0,0,2,0,3) body matter chapter number [Sphinx] > DEFAULT
+            SingleStyledText('6')
+  Paragraph('Maladum', style='body matter chapter title')
+       > (0,0,1,0,2) body matter chapter title [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      Field('Maladum')
+        MixedStyledText('Maladum')
+          MixedStyledText('Maladum')
+            SingleStyledText('Maladum')
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+      Section(id='maladum')   index.rst:153   <section>
+           > (0,0,0,1,4) content chapter [Sphinx] > chapter
+             (0,0,0,1,2) chapter [Sphinx] > DEFAULT
+        DefinitionList()   index.rst:155   <definition_list>
+             > (0,0,0,0,2) definition list [Sphinx] > DEFAULT
+          LabeledFlowable()   index.rst:155   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Type')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Type')
+                    MixedStyledText('Type')   index.rst:155   <term>
+                      SingleStyledText('Type')
+            StaticGroupedFlowables(style='definition')   index.rst:156   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              Paragraph('Dungeon crawler')   index.rst:156   <paragraph>
+                   > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Dungeon crawler')
+                    MixedStyledText('Dungeon crawler')
+                      SingleStyledText('Dungeon crawler')
+          LabeledFlowable()   index.rst:157   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Lien(s)')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Lien(s)')
+                    MixedStyledText('Lien(s)')   index.rst:157   <term>
+                      SingleStyledText('Lien(s)')
+            StaticGroupedFlowables(style='definition')   index.rst:158   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              List(style='bulleted')   index.rst:158   <bullet_list>
+                   > (0,0,1,0,2) bulleted list [Sphinx] > enumerated list
+                ListItem()   index.rst:158   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://123universjeux.fr/test-d...')   index.rst:158   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://123universjeux.fr/test-d...')
+                          MixedStyledText('https://123universjeux.fr/test-d...')
+                            MixedStyledText('https://123universjeux.fr/test-d...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://123universjeux.fr/test-d...')
+                ListItem()   index.rst:159   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://onemoremini.fr/topic/415...')   index.rst:159   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://onemoremini.fr/topic/415...')
+                          MixedStyledText('https://onemoremini.fr/topic/415...')
+                            MixedStyledText('https://onemoremini.fr/topic/415...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://onemoremini.fr/topic/415...')
+        Paragraph('Créé par les fondateurs de Core ...')   index.rst:161   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Créé par les fondateurs de Core ...')
+              MixedStyledText('Créé par les fondateurs de Core ...')
+                SingleStyledText('Créé par les fondateurs de ')
+                MixedStyledText('Core Space', style='strong')   <strong>
+                     > (0,0,1,0,1) strong [Sphinx] > DEFAULT
+                  SingleStyledText('Core Space')
+                SingleStyledText(' quelques années après son succè...')
+            MixedStyledText('Créé par les fondateurs de Core ...')
+              MixedStyledText('Créé par les fondateurs de Core ...')
+                SingleStyledText('Créé par les fondateurs de ')
+                MixedStyledText('Core Space', style='strong')   <strong>
+                     > (0,0,1,0,1) strong [Sphinx] > DEFAULT
+                  SingleStyledText('Core Space')
+                SingleStyledText(' quelques années après son succè...')
+        Paragraph('L’aspect RPG du jeu est promu pa...')   index.rst:165   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('L’aspect RPG du jeu est promu pa...')
+              MixedStyledText('L’aspect RPG du jeu est promu pa...')
+                SingleStyledText('L’aspect RPG du jeu est promu pa...')
+            MixedStyledText('L’aspect RPG du jeu est promu pa...')
+              MixedStyledText('L’aspect RPG du jeu est promu pa...')
+                SingleStyledText('L’aspect RPG du jeu est promu pa...')
+            MixedStyledText('L’aspect RPG du jeu est promu pa...')
+              MixedStyledText('L’aspect RPG du jeu est promu pa...')
+                SingleStyledText('L’aspect RPG du jeu est promu pa...')
+        Paragraph('Le contenu de la boîte semble bi...')   index.rst:170   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Le contenu de la boîte semble bi...')
+              MixedStyledText('Le contenu de la boîte semble bi...')
+                SingleStyledText('Le contenu de la boîte semble bi...')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		13')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		13')
+          MixedStyledText('		13')
+            Tab('	')
+            Tab('	')
+            Field('13')
+              SingleStyledText('13')
+---------------------------------- page 14 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### DownExpandingContainer('floats')
+  StaticGroupedFlowables()
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+#### UpExpandingContainer('header')
+  StaticGroupedFlowables()
+    Header('Jeux de plateau documentation, R...')
+         > (0,0,0,0,2) header [Sphinx] > header_footer
+        MixedStyledText('Jeux de plateau documentation, R...')
+          MixedStyledText('Jeux de plateau documentation, R...')
+            Field('Jeux de plateau documentation')
+              SingleStyledText('Jeux de plateau documentation')
+            SingleStyledText(', ')
+            Field('Release 0.1.0')
+              SingleStyledText('Release 0.1.0')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('14		Chapter 6.  Maladum')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('14		Chapter 6.  Maladum')
+          MixedStyledText('14		Chapter 6.  Maladum')
+            Field('14')
+              SingleStyledText('14')
+            Tab('	')
+            Tab('	')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+            Field('6')
+              SingleStyledText('6')
+            SingleStyledText('.  ')
+            Field('Maladum')
+              MixedStyledText('Maladum')
+                MixedStyledText('Maladum')
+                  SingleStyledText('Maladum')
+---------------------------------- page 15 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### FlowablesContainer('chapter title')
+  Paragraph('Chapter 7', style='body matter chapter label')
+       > (0,0,1,0,2) body matter chapter label [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      MixedStyledText('Chapter 7')
+        MixedStyledText('Chapter 7')
+          MixedStyledText('Chapter ')
+            StringField('Chapter')
+              SingleStyledText('Chapter')
+            SingleStyledText(' ')
+          Field('7', style='number')
+               > (0,0,2,0,3) body matter chapter number [Sphinx] > DEFAULT
+            SingleStyledText('7')
+  Paragraph('Mémoire 44', style='body matter chapter title')
+       > (0,0,1,0,2) body matter chapter title [Sphinx] > DEFAULT
+         (0,0,0,0,2) body [Sphinx] > default
+      Field('Mémoire 44')
+        MixedStyledText('Mémoire 44')
+          MixedStyledText('Mémoire 44')
+            SingleStyledText('Mémoire 44')
+#### ChainedContainer('column1')
+  (continued) StaticGroupedFlowables()
+    (continued) DocumentTree()   index.rst   <document>
+      Section(id='memoire-44')   index.rst:174   <section>
+           > (0,0,0,1,4) content chapter [Sphinx] > chapter
+             (0,0,0,1,2) chapter [Sphinx] > DEFAULT
+        DefinitionList()   index.rst:176   <definition_list>
+             > (0,0,0,0,2) definition list [Sphinx] > DEFAULT
+          LabeledFlowable()   index.rst:176   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Type')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Type')
+                    MixedStyledText('Type')   index.rst:176   <term>
+                      SingleStyledText('Type')
+            StaticGroupedFlowables(style='definition')   index.rst:177   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              Paragraph('Escarmouche')   index.rst:177   <paragraph>
+                   > (0,0,1,0,7) definition paragraph [Sphinx] > body
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Escarmouche')
+                    MixedStyledText('Escarmouche')
+                      SingleStyledText('Escarmouche')
+          LabeledFlowable()   index.rst:178   <definition_list_item>
+               > (0,0,0,0,4) definition list item [Sphinx] > DEFAULT
+            StaticGroupedFlowables(style='definition term')
+                 > (0,0,1,0,5) definition term [Sphinx] > DEFAULT
+              Paragraph('Lien(s)')
+                   > (0,0,1,0,7) definition term paragraph [Sphinx] > default
+                     (0,0,0,0,2) body [Sphinx] > default
+                  MixedStyledText('Lien(s)')
+                    MixedStyledText('Lien(s)')   index.rst:178   <term>
+                      SingleStyledText('Lien(s)')
+            StaticGroupedFlowables(style='definition')   index.rst:179   <definition>
+                 > (0,0,1,0,5) definition [Sphinx] > DEFAULT
+              List(style='bulleted')   index.rst:179   <bullet_list>
+                   > (0,0,1,0,2) bulleted list [Sphinx] > enumerated list
+                ListItem()   index.rst:179   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://paradoxetemporel.fr/6742...')   index.rst:179   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://paradoxetemporel.fr/6742...')
+                          MixedStyledText('https://paradoxetemporel.fr/6742...')
+                            MixedStyledText('https://paradoxetemporel.fr/6742...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://paradoxetemporel.fr/6742...')
+                ListItem()   index.rst:180   <list_item>
+                     x (0,0,1,0,4) bulleted list item
+                  ListItemLabel('•')
+                       > (0,0,1,0,6) bulleted list item label [Sphinx] > list item label
+                         (0,0,0,0,2) list item label [Sphinx] > default
+                      MixedStyledText('•')
+                        SingleStyledText('')
+                        SingleStyledText('•')
+                        SingleStyledText('')
+                  StaticGroupedFlowables()
+                       > (0,0,0,0,3) list item body [Sphinx] > DEFAULT
+                    Paragraph('https://www.wargamer.fr/memoire-...')   index.rst:180   <paragraph>
+                         > (0,0,0,0,5) list item paragraph [Sphinx] > default
+                           (0,0,0,0,2) body [Sphinx] > default
+                        MixedStyledText('https://www.wargamer.fr/memoire-...')
+                          MixedStyledText('https://www.wargamer.fr/memoire-...')
+                            MixedStyledText('https://www.wargamer.fr/memoire-...', style='external link')   <reference>
+                                 > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                              SingleStyledText('https://www.wargamer.fr/memoire-...')
+        Paragraph('Un jeu populaire d’escarmouche b...')   index.rst:182   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Un jeu populaire d’escarmouche b...')
+              MixedStyledText('Un jeu populaire d’escarmouche b...')
+                SingleStyledText('Un jeu populaire d’escarmouche b...')
+            MixedStyledText('Un jeu populaire d’escarmouche b...')
+              MixedStyledText('Un jeu populaire d’escarmouche b...')
+                SingleStyledText('Un jeu populaire d’escarmouche b...')
+            MixedStyledText('Un jeu populaire d’escarmouche b...')
+              MixedStyledText('Un jeu populaire d’escarmouche b...')
+                SingleStyledText('Un jeu populaire d’escarmouche b...')
+        Paragraph('Le jeu est assez simple et laiss...')   index.rst:186   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Le jeu est assez simple et laiss...')
+              MixedStyledText('Le jeu est assez simple et laiss...')
+                SingleStyledText('Le jeu est assez simple et laiss...')
+            MixedStyledText('Le jeu est assez simple et laiss...')
+              MixedStyledText('Le jeu est assez simple et laiss...')
+                SingleStyledText('Le jeu est assez simple et laiss...')
+        Paragraph('Il existe beaucoup d’éditions su...')   index.rst:190   <paragraph>
+             > (0,0,0,0,2) body [Sphinx] > default
+            MixedStyledText('Il existe beaucoup d’éditions su...')
+              MixedStyledText('Il existe beaucoup d’éditions su...')
+                SingleStyledText('Il existe beaucoup d’éditions su...')
+                MixedStyledText('Star Wars : La Bataille de Hoth', style='external link')   <reference>
+                     > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                  SingleStyledText('Star Wars : La Bataille de Hoth')
+            MixedStyledText('Il existe beaucoup d’éditions su...')
+              MixedStyledText('Il existe beaucoup d’éditions su...')
+                SingleStyledText('Il existe beaucoup d’éditions su...')
+                MixedStyledText('Star Wars : La Bataille de Hoth', style='external link')   <reference>
+                     > (0,0,1,0,1) external hyperlink [Sphinx] > DEFAULT
+                  SingleStyledText('Star Wars : La Bataille de Hoth')
+        Admonition()   index.rst:193   <tip>
+             > (0,0,0,1,2) tip admonition [Sphinx] > builtin admonition
+               (0,0,0,0,2) admonition [Sphinx] > DEFAULT
+          AdmonitionTitleParagraph('TipIl faut savoir qu’un des buts...')   index.rst:194   <paragraph>
+               x (1,0,0,1,4) tip admonition title paragraph
+               x (1,0,0,0,4) admonition title paragraph
+               > (0,0,0,0,1) body [Sphinx] > default
+              MixedStyledText('TipIl faut savoir qu’un des buts...')
+                MixedStyledText('TipIl faut savoir qu’un des buts...')
+                  MixedStyledText('Tip', style='inline title')
+                       x (0,0,1,1,3) tip admonition inline title
+                       > (0,0,1,0,3) admonition inline title [Sphinx] > admonition title
+                    SingleStyledText('Tip')
+                  MixedStyledText('Il faut savoir qu’un des buts du...')
+                    MixedStyledText('Il faut savoir qu’un des buts du...')
+                      SingleStyledText('Il faut savoir qu’un des buts du...')
+          Paragraph('Par exemple pour l’édition sur l...')   index.rst:197   <paragraph>
+               > (0,0,0,0,2) body [Sphinx] > default
+              MixedStyledText('Par exemple pour l’édition sur l...')
+                MixedStyledText('Par exemple pour l’édition sur l...')
+                  SingleStyledText('Par exemple pour l’édition sur l...')
+              MixedStyledText('Par exemple pour l’édition sur l...')
+                MixedStyledText('Par exemple pour l’édition sur l...')
+                  SingleStyledText('Par exemple pour l’édition sur l...')
+              MixedStyledText('Par exemple pour l’édition sur l...')
+                MixedStyledText('Par exemple pour l’édition sur l...')
+                  SingleStyledText('Par exemple pour l’édition sur l...')
+        Admonition()   index.rst:202   <note>
+             > (0,0,0,1,2) note admonition [Sphinx] > builtin admonition
+               (0,0,0,0,2) admonition [Sphinx] > DEFAULT
+          AdmonitionTitleParagraph('NoteJe possède un des jeux de ba...')   index.rst:203   <paragraph>
+               x (1,0,0,1,4) note admonition title paragraph
+               x (1,0,0,0,4) admonition title paragraph
+               > (0,0,0,0,1) body [Sphinx] > default
+              MixedStyledText('NoteJe possède un des jeux de ba...')
+                MixedStyledText('NoteJe possède un des jeux de ba...')
+                  MixedStyledText('Note', style='inline title')
+                       x (0,0,1,1,3) note admonition inline title
+                       > (0,0,1,0,3) admonition inline title [Sphinx] > admonition title
+                    SingleStyledText('Note')
+                  MixedStyledText('Je possède un des jeux de base, ...')
+                    MixedStyledText('Je possède un des jeux de base, ...')
+                      SingleStyledText('Je possède un des jeux de base, ...')
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		15')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		15')
+          MixedStyledText('		15')
+            Tab('	')
+            Tab('	')
+            Field('15')
+              SingleStyledText('15')
+---------------------------------- page 17 ----------------------------------
+#### FlowablesContainer('background')
+  StaticGroupedFlowables()
+#### FootnoteContainer('footnotes')
+  StaticGroupedFlowables()
+#### ChainedContainer('column1')
+  StaticGroupedFlowables()
+    StaticGroupedFlowables()
+#### ChainedContainer('column2')
+  StaticGroupedFlowables()
+#### DownExpandingContainer('footer')
+  StaticGroupedFlowables()
+    Footer('		17')
+         > (0,0,0,0,2) footer [Sphinx] > header_footer
+        MixedStyledText('		17')
+          MixedStyledText('		17')
+            Tab('	')
+            Tab('	')
+            Field('17')
+              SingleStyledText('17')
