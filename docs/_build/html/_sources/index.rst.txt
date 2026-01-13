@@ -36,6 +36,10 @@ Escarmouche
     * https://www.lessouterrainsoublies.fr/games
     * https://dystopeek.fr/category/jouer/jds/
 
+.. Note::
+    Ce n'est pas une revue exhaustive, d'autres jeux pourraient être ajoutés au fil du
+    temps.
+
 
 Alien de Gal Force
 ******************
